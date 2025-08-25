@@ -1,0 +1,140 @@
+Date: 25/8/2025
+Time: 12:35
+Phone Number: +525554754678
+Message: Hola desde Python!
+--------------------
+Date: 25/8/2025
+Time: 12:39
+Phone Number: +525554754678
+Message: Hola, este mensaje es automático
+--------------------
+Date: 25/8/2025
+Time: 12:40
+Phone Number: +525554754678
+Message: Hola, este mensaje es automático
+--------------------
+Date: 25/8/2025
+Time: 12:44
+Phone Number: +525554754678
+Message: Hola, este mensaje es automático
+--------------------
+Date: 25/8/2025
+Time: 12:48
+Phone Number: +525554754678
+Message: Hola mar, si ya vi que bajo 16 pesos que bueno, van a comprar, te envio automaticamnete mientras estoy en el bano jaja, no puedo poner la elle jaja, ta bien mar , si desayunaste ?
+--------------------
+Date: 25/8/2025
+Time: 13:9
+Phone Number: +527224390117
+Message: Hola, este es un mensaje automatico
+--------------------
+Date: 25/8/2025
+Time: 13:12
+Phone Number: +525540055973
+Message: Hola, este es un mensaje automatico
+--------------------
+Date: 25/8/2025
+Time: 13:13
+Phone Number: +525540055973
+Message: Hola, este es un mensaje automático
+--------------------
+Date: 25/8/2025
+Time: 13:19
+Phone Number: +525540055973
+Message: Hola, este es un mensaje automático
+--------------------
+Date: 25/8/2025
+Time: 13:22
+Phone Number: +527224390117
+Message: Hola, este es un mensaje automatico
+--------------------
+Date: 25/8/2025
+Time: 13:25
+Phone Number: +525540055973
+Message: Hola, este es un mensaje automatico
+--------------------
+Date: 25/8/2025
+Time: 13:27
+Phone Number: +525540055973
+Message: Hola, este es un mensaje automatico
+--------------------
+Date: 25/8/2025
+Time: 13:29
+Phone Number: +525540055973
+Message: Hola, este es un mensaje automatico
+--------------------
+Date: 25/8/2025
+Time: 13:32
+Phone Number: +525564834389
+Message: Hola, este es un mensaje automatico
+--------------------
+Date: 25/8/2025
+Time: 13:34
+Phone Number: +525540055973
+Message: Hola, este es un mensaje automatico
+--------------------
+Date: 25/8/2025
+Time: 13:45
+Phone Number: +525540055973
+Message: Hola, este es un mensaje automático
+--------------------
+Date: 25/8/2025
+Time: 13:50
+Phone Number: +525540055973
+Message: Hola, este es un mensaje automático
+--------------------
+Date: 25/8/2025
+Time: 14:3
+Phone Number: +525564834389
+Message: Hola, este es un mensaje automático
+--------------------
+Date: 25/8/2025
+Time: 14:7
+Phone Number: +527228730602
+Message: Hola, este es un mensaje automático
+--------------------
+Date: 25/8/2025
+Time: 14:8
+Phone Number: +527228730602
+Message: Hola, este es un mensaje automático x2
+--------------------
+Date: 25/8/2025
+Time: 14:18
+Phone Number: +527224390117
+Message: Si pa por aca ya anda lloviendo
+--------------------
+Date: 25/8/2025
+Time: 14:22
+Phone Number: +527224390117
+Message: Si pa por aca ya anda lloviendo
+--------------------
+Date: 25/8/2025
+Time: 14:27
+Phone Number: +525540055973
+Message: Hola, este es un mensaje automático x3
+--------------------
+Date: 25/8/2025
+Time: 14:35
+Phone Number: +527224390117
+Message: y que vas a comer
+--------------------
+Date: 25/8/2025
+Time: 14:40
+Phone Number: +527224390117
+Message: y que vas a comer
+--------------------
+Date: 25/8/2025
+Time: 14:48
+Phone Number: +527224390117
+Message: y que vas a comer
+--------------------
+Date: 25/8/2025
+Time: 14:54
+Phone Number: +527224390117
+Message: enserio?
+--------------------
+Date: 25/8/2025
+Time: 14:56
+Phone Number: +527224390117
+Message: enserio pa?
+--------------------
